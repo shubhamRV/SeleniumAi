@@ -31,7 +31,7 @@ pipeline {
             }
         }
 
-        stage("Run Tests [${params.TEST_GROUP}]") {
+        stage('Run Tests [' + params.TEST_GROUP + ']') {
             steps {
                 sh """
                     export TEST_GROUP=${params.TEST_GROUP}
