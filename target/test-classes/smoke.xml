@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="ParallelSuite" parallel="methods" thread-count="2">
+  <listeners>
+    <listener class-name="com.example.Listeners.MyListener"/>
+  </listeners>
+  <test name="TableTestParallel">
+    <classes>
+      <class name="com.example.SampleSeleniumTest"/>
+      <class name="com.example.TableTest"/>
+    </classes>
+    <groups>
+    <run>
+      <include name="smoke"/>
+    </run>
+  </groups>
+  </test>
+</suite>
